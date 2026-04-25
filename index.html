@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sharan Mahendra | Data Analyst</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">Sharan</a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Hamburger Menu (mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+
+  <!-- ========== HERO SECTION ========== -->
+  <section id="home" class="hero">
+    <div class="hero-content reveal">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Sharan Mahendra</h1>
+      <h2 class="hero-title">Data Analyst <span class="accent">|</span> AI Enthusiast</h2>
+      <p class="hero-tagline">
+        I build real-world data projects that turn raw data into meaningful insights and practical solutions.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+    <!-- Decorative background blob -->
+    <div class="hero-blob" aria-hidden="true"></div>
+  </section>
+
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">Who I Am</p>
+        <h2 class="section-title">About Me</h2>
+      </div>
+
+      <div class="about-grid reveal">
+        <!-- Left: Avatar / Photo Card -->
+        <div class="about-avatar-wrap">
+          <div class="about-avatar">
+            <img src="profile.jpg" alt="Sharan Mahendra" class="about-avatar-img" onload="this.nextElementSibling.style.display='none'" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+            <div class="about-avatar-placeholder">SM</div>
+          </div>
+          <!-- Quick stats -->
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-num">3+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">5+</span>
+              <span class="stat-label">Tools Mastered</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">Professional</span>
+              <span class="stat-label">Approach</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Text -->
+        <div class="about-text">
+          <p>
+            I am a final-year BCA student focused on Data Analytics and AI. Rather than stopping at theory,
+            I build practical projects — from machine learning classifiers to business dashboards — that
+            demonstrate how data can drive real decisions.
+          </p>
+          <p>
+            I work with <strong>Python</strong>, <strong>SQL</strong>, <strong>Excel</strong>, and
+            <strong>Power BI</strong> to analyze data, build models, and present insights clearly.
+            My approach is straightforward: understand the problem, clean the data, and communicate findings
+            without unnecessary complexity.
+          </p>
+          <p>
+            I am preparing for data-focused roles where I can contribute to analytics teams and grow in a
+            results-oriented environment.
+          </p>
+          <a href="#contact" class="btn btn-primary">
+            Get in Touch
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== SKILLS SECTION ========== -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">What I Use</p>
+        <h2 class="section-title">Skills</h2>
+      </div>
+
+      <div class="skills-grid">
+
+        <!-- Programming -->
+        <div class="skill-card reveal">
+          <div class="skill-card-header">
+            <i class="fa-solid fa-code skill-icon"></i>
+            <h3>Programming</h3>
+          </div>
+          <ul class="skill-list">
+            <li><span class="skill-dot"></span>Python</li>
+            <li><span class="skill-dot"></span>SQL</li>
+          </ul>
+        </div>
+
+        <!-- Data Tools -->
+        <div class="skill-card reveal">
+          <div class="skill-card-header">
+            <i class="fa-solid fa-chart-bar skill-icon"></i>
+            <h3>Data Tools</h3>
+          </div>
+          <ul class="skill-list">
+            <li><span class="skill-dot"></span>Excel</li>
+            <li><span class="skill-dot"></span>Power BI</li>
+          </ul>
+        </div>
+
+        <!-- Libraries -->
+        <div class="skill-card reveal">
+          <div class="skill-card-header">
+            <i class="fa-solid fa-layer-group skill-icon"></i>
+            <h3>Libraries</h3>
+          </div>
+          <ul class="skill-list">
+            <li><span class="skill-dot"></span>Pandas</li>
+            <li><span class="skill-dot"></span>Scikit-learn</li>
+            <li><span class="skill-dot"></span>Matplotlib</li>
+          </ul>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-card reveal">
+          <div class="skill-card-header">
+            <i class="fa-brands fa-git-alt skill-icon"></i>
+            <h3>Tools</h3>
+          </div>
+          <ul class="skill-list">
+            <li><span class="skill-dot"></span>Git &amp; GitHub</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== PROJECTS SECTION ========== -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">What I've Built</p>
+        <h2 class="section-title">Projects</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="project-card reveal">
+          <div class="project-top">
+            <div class="project-icon-wrap">
+              <i class="fa-solid fa-robot"></i>
+            </div>
+            <span class="project-badge">AI / Insurance</span>
+          </div>
+          <h3 class="project-title">SmartClaim AI (In Progress)</h3>
+          <p class="project-desc">
+            Developing an AI-assisted insurance claim system with claim submission and tracking features.
+            Working on image-based damage detection logic and basic cost estimation.
+            Designed a simple workflow for claim processing and data storage.
+          </p>
+          <div class="project-tools">
+            <span class="tool-tag">Python</span>
+            <span class="tool-tag">FastAPI</span>
+            <span class="tool-tag">AI Concepts</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top">
+            <div class="project-icon-wrap">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <span class="project-badge">Data Analytics</span>
+          </div>
+          <h3 class="project-title">Smart Campus – Student Analytics Platform</h3>
+          <p class="project-desc">
+            Developed a system to track student performance and skill progress.
+            Analyzed student data to identify learning patterns and trends.
+            Designed features for monitoring and reporting student insights.
+          </p>
+          <div class="project-tools">
+            <span class="tool-tag">Python</span>
+            <span class="tool-tag">Pandas</span>
+            <span class="tool-tag">Data Analysis</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top">
+            <div class="project-icon-wrap">
+              <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <span class="project-badge">Dashboard</span>
+          </div>
+          <h3 class="project-title">Sales Trend Analysis Dashboard</h3>
+          <p class="project-desc">
+            Built an interactive Power BI dashboard to analyze sales performance.
+            Performed data preprocessing using Python (Pandas).
+            Identified trends and patterns to support business decision-making.
+          </p>
+          <div class="project-tools">
+            <span class="tool-tag">Power BI</span>
+            <span class="tool-tag">Excel</span>
+            <span class="tool-tag">Pandas</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top">
+            <div class="project-icon-wrap">
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+            <span class="project-badge">Web App</span>
+          </div>
+          <h3 class="project-title">Student Result Management System (Frontend)</h3>
+          <p class="project-desc">
+            Worked on frontend development for a web-based result management system.
+            Implemented user interface elements for managing student data and results.
+            Supported CRUD operations and basic application functionality.
+          </p>
+          <div class="project-tools">
+            <span class="tool-tag">HTML</span>
+            <span class="tool-tag">CSS</span>
+            <span class="tool-tag">JavaScript</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">Let's Connect</p>
+        <h2 class="section-title">Contact</h2>
+      </div>
+
+      <div class="contact-grid">
+
+        <div class="contact-info reveal">
+          <p class="contact-desc">
+            If you'd like to discuss a project, a role, or anything data-related —
+            feel free to reach out. I'm open to opportunities that allow me to
+            contribute to data-driven teams and deliver clear business outcomes.
+          </p>
+        </div>
+
+        <div class="contact-cards reveal">
+          <a class="contact-card" href="mailto:sharanmahendra7@gmail.com" target="_blank" rel="noreferrer">
+            <div class="contact-card-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <p class="contact-card-title">Email</p>
+              <p class="contact-card-text">sharanmahendra7@gmail.com</p>
+            </div>
+          </a>
+          <a class="contact-card" href="https://www.linkedin.com/in/sharan-mahender2" target="_blank" rel="noreferrer">
+            <div class="contact-card-icon"><i class="fa-brands fa-linkedin"></i></div>
+            <div>
+              <p class="contact-card-title">LinkedIn</p>
+              <p class="contact-card-text">linkedin.com/in/sharan-mahender2</p>
+            </div>
+          </a>
+          <a class="contact-card" href="https://github.com/sharanmahendra7" target="_blank" rel="noreferrer">
+            <div class="contact-card-icon"><i class="fa-brands fa-github"></i></div>
+            <div>
+              <p class="contact-card-title">GitHub</p>
+              <p class="contact-card-text">github.com/sharanmahendra7</p>
+            </div>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== FOOTER ========== -->
+  <footer id="footer">
+    <div class="container footer-inner">
+      <p class="footer-name">Sharan Mahendra</p>
+      <p class="footer-copy">&copy; <span id="year"></span> · Built with HTML, CSS &amp; JavaScript</p>
+      <div class="footer-socials">
+        <a href="mailto:sharanmahendra7@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://www.linkedin.com/in/sharan-mahender2" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://github.com/sharanmahendra7" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
